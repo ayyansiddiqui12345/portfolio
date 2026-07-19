@@ -71,7 +71,8 @@ const About = () => {
                 <Box>
                   <strong>Email:</strong>
                   <Typography>
-                    ayyanbhai476@gmail.com
+                    ayyansiddiqui112007@gmail.com <br />
+                    ayyan112007@gmail.com
                   </Typography>
                 </Box>
 

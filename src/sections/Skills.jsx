@@ -52,11 +52,7 @@ const skills = [
     description: "Version Control",
     icon: <FaGitAlt />,
   },
-  {
-    title: "GitHub",
-    description: "Code Hosting",
-    icon: <FaGithub />,
-  },
+  
 ];
 
 const Skills = () => {

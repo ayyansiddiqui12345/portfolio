@@ -55,13 +55,7 @@ const Hero = () => {
 
             <Box className="hero-buttons">
 
-              <Button variant="contained">
-                View My Work
-              </Button>
-
-              <Button variant="outlined">
-                Contact Me
-              </Button>
+              
 
             </Box>
 

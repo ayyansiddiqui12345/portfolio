@@ -21,12 +21,7 @@ const Footer = () => {
     <footer className="footer">
       <Container maxWidth="lg">
         <Box className="footer-content">
-          <Typography
-            variant="h4"
-            className="footer-name"
-          >
-            Muhammad Ayyan Hussain Siddiqui
-          </Typography>
+          
 
           <Typography className="footer-role">
             Frontend Developer
@@ -38,9 +33,9 @@ const Footer = () => {
           </Typography>
 
           <Box className="footer-contact">
-            <a href="mailto:ayyanbhai476@gmail.com">
+            <a href="mailto:ayyansiddiqui112007@gmail.com">
               <FaEnvelope />
-              <span>ayyanbhai476@gmail.com</span>
+              <span>ayyansiddiqui112007@gmail.com</span>
             </a>
           </Box>
 
@@ -54,7 +49,7 @@ const Footer = () => {
             </a>
 
             <a
-              href="https://www.linkedin.com/"
+              href="https://www.linkedin.com/in/ayyan-siddiqui-956847231/"
               target="_blank"
               rel="noreferrer"
             >

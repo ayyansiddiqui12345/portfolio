@@ -86,7 +86,7 @@ const Contact = () => {
                                 </Typography>
 
                                 <Typography>
-                                    ayyanbhai476@gmail.com
+                                    ayyansiddiqui112007@gmail.com
                                 </Typography>
                             </Box>
 
@@ -119,7 +119,7 @@ const Contact = () => {
                             </a>
 
                             <a
-                                href="https://www.linkedin.com/"
+                                href="https://www.linkedin.com/in/ayyan-siddiqui-956847231/"
                                 target="_blank"
                                 rel="noreferrer"
                             >
