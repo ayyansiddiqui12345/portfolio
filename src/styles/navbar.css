@@ -1,0 +1,27 @@
+.navbar{
+    background:rgba(15,23,42,.8)!important;
+    backdrop-filter:blur(12px);
+}
+
+.navbar-toolbar{
+    display:flex;
+    justify-content:space-between;
+}
+
+.logo{
+    font-weight:700!important;
+}
+
+.nav-links{
+    display:flex;
+    gap:15px;
+    align-items:center;
+}
+
+@media(max-width:900px){
+
+.nav-links{
+display:none;
+}
+
+}

@@ -1,0 +1,134 @@
+.about {
+  padding: 120px 0;
+  background: #08111f;
+}
+
+/* Section Heading */
+
+.section-title {
+  margin-bottom: 70px !important;
+  font-weight: 700 !important;
+  color: white;
+}
+
+/* Main Layout */
+
+.about-image {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.profile-image {
+  width: 280px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+  border: 4px solid #1976d2;
+  box-shadow: 0 20px 40px rgba(25, 118, 210, 0.25);
+  transition: 0.4s ease;
+}
+
+.profile-image:hover {
+  transform: scale(1.04);
+}
+
+/* Right Side */
+
+.about-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: white;
+}
+
+.about-heading {
+  font-size: 2.2rem !important;
+  font-weight: 700 !important;
+  margin-bottom: 10px !important;
+  text-align: left;
+}
+
+.about-role {
+  color: #1976d2;
+  font-size: 1.2rem !important;
+  margin-bottom: 25px !important;
+  text-align: left;
+}
+
+.about-description {
+  color: #bdbdbd;
+  line-height: 1.9;
+  font-size: 1rem;
+  text-align: left;
+}
+
+/* Information */
+
+.about-info {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.about-info strong {
+  display: block;
+  color: white;
+  margin-bottom: 5px;
+}
+
+.about-info p {
+  color: #bdbdbd;
+}
+
+/* Download Button */
+
+.about-content .MuiButton-root {
+  width: fit-content;
+  margin-top: 35px;
+}
+
+/* ========================= */
+/* Responsive */
+/* ========================= */
+
+@media (max-width: 900px) {
+  .about {
+    padding: 90px 20px;
+  }
+
+  .section-title {
+    margin-bottom: 50px !important;
+  }
+
+  .about-image {
+    margin-bottom: 40px;
+  }
+
+  .profile-image {
+    width: 220px;
+    height: 220px;
+  }
+
+  .about-content {
+    align-items: center;
+    text-align: center;
+  }
+
+  .about-heading,
+  .about-role,
+  .about-description {
+    text-align: center;
+  }
+
+  .about-info {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .about-content .MuiButton-root {
+    width: 100%;
+    max-width: 250px;
+  }
+}
