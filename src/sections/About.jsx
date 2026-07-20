@@ -86,9 +86,9 @@ const About = () => {
               </Box>
               <Button
                 variant="contained"
-                size="large"
-                href="/ayyan_siddiqui.png"
-                download="Muhammad_Ayyan_Hussain_Siddiqui_CV.png"
+                component="a"
+                href="/cv.pdf"
+                download="Ayyan_Siddiqui_CV.pdf"
               >
                 Download CV
               </Button>
