@@ -36,7 +36,7 @@ const projects = [
 
     tech: ["React", "Material UI"],
 
-    live: "https://your-portfolio.vercel.app",
+    live: "https://usaib.netlify.app/",
   },
 
   {
