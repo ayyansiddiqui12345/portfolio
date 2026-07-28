@@ -10,20 +10,20 @@ import {
 
 import { FiExternalLink } from "react-icons/fi";
 
-import Expense from "../assets/images/expense.png";
+import Expense from "../assets/images/admin-dashboard.png";
 import Portfolio from "../assets/images/portfolio.png";
 import Lockable from "../assets/images/lockable.png";
 
 const projects = [
   {
-    title: "Expense Manager",
+    title: "Admin Dashboard Template",
     image: Expense,
     description:
-      "A responsive expense management application built with React and Material UI.",
+      "A responsive Admin dashboard template  built with React.",
 
     tech: ["React", "Material UI"],
 
-    live: "https://your-expense-manager.vercel.app",
+    live: "https://coreui-free-react-admin-template-two.vercel.app/",
   },
 
   {
