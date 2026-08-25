@@ -10,21 +10,21 @@ import {
 
 import { FiExternalLink } from "react-icons/fi";
 
-import AnsariSports from "../assets/images/ansari-sports.png";
+import PrimeGear from "../assets/images/prime-gear.png";
 import JummaNihari from "../assets/images/jumma-nihari.png";
 import Lockable from "../assets/images/lockable.png";
 
 const projects = [
   {
-    title: "Ansari Sports Shop",
-    image: AnsariSports,
+    title: "Prime Gear",
+    image: PrimeGear,
 
     description:
       "A premium business website for a sports shop, showcasing sports equipment, product categories, store information, and direct WhatsApp ordering.",
 
     tech: ["React", "Vite", "CSS"],
 
-    live: "https://ansari-sports.vercel.app/",
+    live: "https://sports-shop-lyart.vercel.app/",
   },
 
   {
