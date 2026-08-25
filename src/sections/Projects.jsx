@@ -10,42 +10,41 @@ import {
 
 import { FiExternalLink } from "react-icons/fi";
 
-import Expense from "../assets/images/admin-dashboard.png";
-import Portfolio from "../assets/images/portfolio.png";
+import AnsariSports from "../assets/images/ansari-sports.png";
+import JummaNihari from "../assets/images/jumma-nihari.png";
 import Lockable from "../assets/images/lockable.png";
 
 const projects = [
   {
-    title: "Admin Dashboard Template",
-    image: Expense,
+    title: "Ansari Sports Shop",
+    image: AnsariSports,
+
     description:
-      "A responsive Admin dashboard template  built with React.",
+      "A premium business website for a sports shop, showcasing sports equipment, product categories, store information, and direct WhatsApp ordering.",
 
-    tech: ["React", "Material UI"],
+    tech: ["React", "Vite", "CSS"],
 
-    live: "https://coreui-free-react-admin-template-two.vercel.app/",
+    live: "https://ansari-sports.vercel.app/",
   },
 
   {
-    title: "Personal Portfolio",
-
-    image: Portfolio,
+    title: "Jumma Gujjar Nihari & Pakwan",
+    image: JummaNihari,
 
     description:
-      "A modern developer portfolio showcasing my projects, skills, and experience.",
+      "A modern restaurant website designed to showcase the menu, restaurant identity, location, and provide customers with a simple ordering experience.",
 
-    tech: ["React", "Material UI"],
+    tech: ["React", "MUI", "Responsive UI"],
 
-    live: "https://usaib.netlify.app/",
+    live: "https://jumma-nihari.vercel.app/",
   },
 
   {
     title: "Lockable Snaps Landing Page",
-
     image: Lockable,
 
     description:
-      "A responsive landing page designed for  online dealings of graphics with a modern and clean user interface.",
+      "A modern and responsive landing page designed for online graphics dealings with a clean interface and engaging user experience.",
 
     tech: ["React", "JavaScript"],
 
@@ -56,64 +55,137 @@ const projects = [
 const Projects = () => {
   return (
     <section id="projects" className="projects">
+
       <Container maxWidth="lg">
-        <Typography
-          variant="h3"
-          align="center"
-          className="section-title"
-        >
-          Featured Projects
-        </Typography>
+
+        {/* SECTION HEADER */}
+
+        <Box className="projects-header">
+
+          <Typography
+            variant="h3"
+            className="section-title"
+          >
+            Featured Projects
+          </Typography>
+
+          <Typography className="projects-subtitle">
+            A selection of websites and digital experiences
+            I've designed and developed.
+          </Typography>
+
+        </Box>
+
+
+        {/* PROJECTS */}
 
         <Box className="projects-grid">
-          {projects.map((project) => (
+
+          {projects.map((project, index) => (
+
             <Box
               className="project-card"
               key={project.title}
             >
-              <img
-                src={project.image}
-                alt={project.title}
-                className="project-image"
-              />
+
+              {/* PROJECT IMAGE */}
+
+              <Box className="project-image-wrapper">
+
+                <img
+                  src={project.image}
+                  alt={project.title}
+                  className="project-image"
+                />
+
+                <Box className="project-number">
+                  0{index + 1}
+                </Box>
+
+              </Box>
+
+
+              {/* PROJECT CONTENT */}
 
               <Box className="project-content">
-                <Typography variant="h5">
+
+                <Typography
+                  variant="h5"
+                  className="project-title"
+                >
                   {project.title}
                 </Typography>
 
-                <Typography className="project-description">
+
+                <Typography
+                  className="project-description"
+                >
                   {project.description}
                 </Typography>
 
+
+                {/* TECHNOLOGIES */}
+
                 <Box className="tech-stack">
+
                   {project.tech.map((tech) => (
+
                     <Chip
                       key={tech}
                       label={tech}
-                      color="primary"
                       size="small"
+                      className="tech-chip"
                     />
+
                   ))}
+
                 </Box>
 
+
+                {/* BUTTON */}
+
                 <Box className="project-buttons">
-                  <Button
-                    variant="contained"
-                    startIcon={<FiExternalLink />}
-                    href={project.live}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    fullWidth
-                  >
-                    Live Demo
-                  </Button>
+
+                  {project.live !== "#" ? (
+
+                    <Button
+                      variant="contained"
+                      startIcon={<FiExternalLink />}
+                      href={project.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="live-button"
+                      fullWidth
+                    >
+                      View Live Project
+                    </Button>
+
+                  ) : (
+
+                    <Button
+                      variant="contained"
+                      startIcon={<FiExternalLink />}
+                      className="live-button"
+                      fullWidth
+                      disabled
+                    >
+                      Coming Soon
+                    </Button>
+
+                  )}
+
                 </Box>
+
               </Box>
+
             </Box>
+
           ))}
+
         </Box>
+
       </Container>
+
     </section>
   );
 };

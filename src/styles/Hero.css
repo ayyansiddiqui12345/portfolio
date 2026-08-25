@@ -1,67 +1,460 @@
-.hero{
-min-height:100vh;
-display:flex;
-align-items:center;
-padding-top:80px;
+.hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  padding: 100px 0 90px;
+  background:
+    radial-gradient(
+      circle at 75% 45%,
+      rgba(25, 118, 210, 0.16),
+      transparent 32%
+    ),
+    #081426;
 }
 
-.hero-container{
-display:flex;
-justify-content:space-between;
-align-items:center;
-gap:50px;
+.hero-container {
+  min-height: 650px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
 }
 
-.hero-left{
-flex:1;
+
+/* =========================
+   LEFT SIDE
+========================= */
+
+.hero-left {
+  flex: 1;
+  max-width: 720px;
+  position: relative;
+  z-index: 5;
 }
 
-.hero-right{
-flex:1;
-display:flex;
-justify-content:center;
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 9px 15px;
+  margin-bottom: 25px;
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 30px;
+
+  background: rgba(255, 255, 255, 0.045);
+  backdrop-filter: blur(10px);
+
+  color: #b8c7dc;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.3px;
 }
 
-.hero-title{
-font-size:4rem!important;
-font-weight:700!important;
-margin:20px 0!important;
+.status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #29d391;
+  box-shadow: 0 0 12px rgba(41, 211, 145, 0.8);
 }
 
-.hero-subtitle{
-color:#4F8CFF;
-margin-bottom:20px!important;
+
+.hero-greeting {
+  color: #3296ff !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
+  margin-bottom: 10px !important;
+  letter-spacing: 0.5px;
 }
 
-.hero-description{
-color:#CBD5E1;
-line-height:1.8;
-margin-bottom:30px!important;
+
+.hero-title {
+  font-size: clamp(48px, 6vw, 76px) !important;
+  line-height: 1.03 !important;
+  font-weight: 800 !important;
+  letter-spacing: -2.5px !important;
+  color: #ffffff;
+  margin-bottom: 22px !important;
 }
 
-.hero-buttons{
-display:flex;
-gap:20px;
+.hero-title span {
+  color: transparent;
+  background: linear-gradient(
+    90deg,
+    #2196f3,
+    #64b5f6
+  );
+  background-clip: text;
+  -webkit-background-clip: text;
 }
 
-.hero-image{
-width:100%;
-max-width:400px;
+
+.hero-subtitle {
+  color: #d8e2f0 !important;
+  font-size: clamp(24px, 3vw, 34px) !important;
+  font-weight: 500 !important;
+  line-height: 1.3 !important;
+  margin-bottom: 22px !important;
 }
 
-@media(max-width:900px){
 
-.hero-container{
-flex-direction:column-reverse;
-text-align:center;
+.hero-description {
+  max-width: 650px;
+  color: #9eafc5 !important;
+  font-size: 17px !important;
+  line-height: 1.8 !important;
+  margin-bottom: 34px !important;
 }
 
-.hero-buttons{
-justify-content:center;
+
+/* =========================
+   BUTTONS
+========================= */
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  margin-bottom: 48px;
 }
 
-.hero-title{
-font-size:2.8rem!important;
+.hero-primary-btn {
+  min-width: 155px !important;
+  height: 52px !important;
+  padding: 0 25px !important;
+
+  border-radius: 10px !important;
+
+  background: linear-gradient(
+    135deg,
+    #1976d2,
+    #2196f3
+  ) !important;
+
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+
+  box-shadow:
+    0 10px 30px rgba(25, 118, 210, 0.25) !important;
+
+  transition: all 0.3s ease !important;
 }
+
+.hero-primary-btn:hover {
+  transform: translateY(-3px);
+
+  box-shadow:
+    0 15px 35px rgba(25, 118, 210, 0.4) !important;
+}
+
+
+.hero-secondary-btn {
+  min-width: 130px !important;
+  height: 52px !important;
+  padding: 0 25px !important;
+
+  border-radius: 10px !important;
+
+  border: 1px solid rgba(255, 255, 255, 0.2) !important;
+
+  color: #ffffff !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+
+  transition: all 0.3s ease !important;
+}
+
+.hero-secondary-btn:hover {
+  border-color: #2196f3 !important;
+  background: rgba(33, 150, 243, 0.08) !important;
+  transform: translateY(-3px);
+}
+
+
+/* =========================
+   STATS
+========================= */
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.hero-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.stat-number {
+  color: #ffffff !important;
+  font-size: 19px !important;
+  font-weight: 700 !important;
+}
+
+.stat-label {
+  color: #7f91a9 !important;
+  font-size: 12px !important;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+.stat-divider {
+  width: 1px;
+  height: 35px;
+  background: rgba(255, 255, 255, 0.12);
+}
+
+
+/* =========================
+   RIGHT SIDE
+========================= */
+
+.hero-right {
+  width: 430px;
+  height: 500px;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+/* Background glow */
+
+.hero-glow {
+  position: absolute;
+  width: 280px;
+  height: 280px;
+
+  border-radius: 50%;
+
+  background: rgba(33, 150, 243, 0.18);
+
+  filter: blur(80px);
+}
+
+
+/* Decorative orbit circles */
+
+.hero-orbit {
+  position: absolute;
+  border: 1px solid rgba(33, 150, 243, 0.18);
+  border-radius: 50%;
+}
+
+.orbit-one {
+  width: 360px;
+  height: 360px;
+}
+
+.orbit-two {
+  width: 270px;
+  height: 270px;
+}
+
+
+/* Center card */
+
+.hero-center-card {
+  position: relative;
+  z-index: 3;
+
+  width: 260px;
+  min-height: 300px;
+
+  padding: 38px 32px;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+
+  border-radius: 22px;
+
+  background:
+    linear-gradient(
+      145deg,
+      rgba(30, 48, 72, 0.85),
+      rgba(10, 24, 42, 0.95)
+    );
+
+  border: 1px solid rgba(255, 255, 255, 0.1);
+
+  box-shadow:
+    0 30px 70px rgba(0, 0, 0, 0.35),
+    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+
+  backdrop-filter: blur(15px);
+
+  transform: rotate(3deg);
+
+  transition: transform 0.4s ease;
+}
+
+.hero-center-card:hover {
+  transform: rotate(0deg) translateY(-8px);
+}
+
+
+.hero-card-small {
+  color: #4da3ff !important;
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  letter-spacing: 2px !important;
+  margin-bottom: 22px !important;
+}
+
+
+.hero-card-title {
+  color: #ffffff !important;
+  font-size: 32px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+}
+
+
+.hero-card-line {
+  width: 45px;
+  height: 3px;
+  margin: 25px 0;
+
+  border-radius: 10px;
+
+  background: #2196f3;
+}
+
+
+.hero-card-tech {
+  color: #8ea1ba !important;
+  font-size: 12px !important;
+  line-height: 1.6 !important;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 1000px) {
+
+  .hero-container {
+    gap: 30px;
+  }
+
+  .hero-right {
+    width: 350px;
+  }
+
+  .hero-title {
+    font-size: 56px !important;
+  }
+
+}
+
+
+@media (max-width: 800px) {
+
+  .hero {
+    padding: 80px 0;
+  }
+
+  .hero-container {
+    flex-direction: column;
+    text-align: center;
+    min-height: auto;
+  }
+
+  .hero-left {
+    max-width: 700px;
+  }
+
+  .hero-badge {
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .hero-description {
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .hero-buttons {
+    justify-content: center;
+  }
+
+  .hero-stats {
+    justify-content: center;
+  }
+
+  .hero-right {
+    width: 100%;
+    height: 350px;
+  }
+
+}
+
+
+@media (max-width: 500px) {
+
+  .hero {
+    padding: 65px 0;
+  }
+
+  .hero-title {
+    font-size: 43px !important;
+    letter-spacing: -1.5px !important;
+  }
+
+  .hero-subtitle {
+    font-size: 23px !important;
+  }
+
+  .hero-description {
+    font-size: 15px !important;
+    line-height: 1.7 !important;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .hero-primary-btn,
+  .hero-secondary-btn {
+    width: 100% !important;
+  }
+
+  .hero-stats {
+    gap: 15px;
+  }
+
+  .stat-divider {
+    height: 30px;
+  }
+
+  .hero-right {
+    height: 300px;
+  }
+
+  .orbit-one {
+    width: 270px;
+    height: 270px;
+  }
+
+  .orbit-two {
+    width: 210px;
+    height: 210px;
+  }
+
+  .hero-center-card {
+    width: 220px;
+    min-height: 260px;
+  }
 
 }
